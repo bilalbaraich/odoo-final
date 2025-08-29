@@ -2,7 +2,7 @@ Babel==2.12.1
 chardet==5.2.0
 decorator==5.1.1
 docutils==0.20.1
-gevent==23.9.0
+gevent==23.9.0.post1
 greenlet==2.0.2
 Jinja2==3.1.2
 lxml==4.9.3
