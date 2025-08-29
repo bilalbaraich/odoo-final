@@ -1,1 +1,1 @@
-web: python3 odoo-bin --config=odoo.conf
+web: ./odoo-bin -c odoo.conf --http-port=$PORT
